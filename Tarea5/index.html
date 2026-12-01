@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario del Gobierno</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Registro en la Sede Electronica</h1>
+
+    <h2>Datos del usuario</h2>
+
+    <p class="aviso">Los campos marcados como obligatorios (*) deben completarse correctamente. Compruebe que los datos
+        personales coincidan con su documento de identidad antes de enviar el formulario
+    </p>
+
+    <form id="formulario" onsubmit="return comprobarFormulario()">
+
+        <label for="nombre">*Nombre:</label>
+        <input type="text" id="nombre" name="nombre" class="campo" placeholder="Ejemplo: Pedro" required>
+
+        <br>
+        <br>
+
+        <label for="apellido1">*Primer apellido:</label>
+        <input type="text" id="apellido1" name="apellido1" class="campo" placeholder="Ejemplo: García" required>
+
+        <br>
+        <br>
+
+        <label for="apellido2">*Segundo apellido:</label>
+        <input type="text" id="apellido2" name="apellido2" class="campo" placeholder="Ejemplo: Martinez">
+
+        <br>
+        <br>
+
+        <label for="fecha">*Fecha de nacimiento:</label>
+        <input type="date" id="fecha" name="fecha" class="campo" required>
+
+        <br>
+        <br>
+
+        <label for="tipoDocumento">Tipo de documento:</label>
+        <select id="tipoDocumento" name="tipoDocumento">
+            <option value="DNI">DNI</option>
+            <option value="NIE">NIE</option>
+        </select>
+
+        <br>
+        <br>
+
+        <label for="numeroDocumento">*Numero de documento:</label>
+        <input type="text" id="numeroDocumento" name="numeroDocumento" placeholder="Ejemplo: ABCD" required>
+
+        <br>
+        <br>
+
+        <p>Este identificador se utilizará como usuario de acceso a la Sede electrónica.</p>
+
+        <br>
+
+        <label for="contraseña">*Contraseña:</label>
+        <input type="password" id="contrasenia" name="contrasenia" class="campo" placeholder="Introduce tu contraseña" required>
+
+        <br>
+        <br>
+
+        <label for="repetirContraseña">*Repetir contraseña:</label>
+        <input type="password" id="repetirContrasenia" name="repetirContrasenia" class="campo" placeholder="Introduce de nuevo tu contraseña" required>
+
+        <br>
+        <br>
+
+        <label for="numeroSoporte">*Número de soporte (IDESP/IXESP):</label>
+        <input type="text" id="numeroSoporte" name="numeroSoporte" placeholder="Introduce tu número de soporte" required>
+
+        <br>
+        <br>
+
+        <p>Si selecciona como Tipo de Documento DNI deberá informar el IDESP, si por el contrario selecciona NIE deberá informar 
+            el IXESP para que el Sistema pueda verificar sus Datos de Identidad con la Dirección General de la Policía.
+            Ver ayuda identidad.
+            Le recordamos en tal caso, que la información introducida en los campos <b>Nombre, Primer apellido y Segundo apellido 
+            (en caso de estar informado) deben ser EXACTAMENTE IGUALES a los existentes en su documento de identificación.</b>
+        </p>
+
+        <br>
+
+        <label for="correo">*Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" class="campo" placeholder="pepe@gmail.com" required>
+
+        <br>
+        <br>
+
+        <label for="repetirCorreo">*Repetir correo electrónico:</label>
+        <input type="email" id="repetirCorreo" name="repetirCorreo" class="campo" placeholder="Introduce de nuevo tu correo electrónico" required>
+
+        <br>
+        <br>
+
+        <label for="telefono">*Telefono móvil:</label>
+        <input type="tel" id="telefono" name="telefono" class="campo" placeholder="Ejemplo: 612345678" required>
+
+        <p>El correo electrónico y el teléfono móvil indicados se utilizarán para recibir comunicaciones relativas a 
+            los trámites implementados en esta sede electrónica.
+        </p>
+
+        <h2>Declaraciones</h2>
+
+        <p>
+            <input type="checkbox" id="declaracion" name="declaracion" class="casilla" required>
+            <label for="declaracion" class="declaracion">
+                *Declaro que los datos que figuran en la solicitud de registro son
+                ciertos, asumiendo en caso contrario, las responsabilidades que
+                pudieran derivarse de su inexactitud y autorizando al Ministerio de
+                Educación y Formación Profesional la consulta de los mismos en el
+                Sistema de Verificación de Datos de Identidad de la Dirección
+                General de la Policía.
+            </label>
+        </p>
+
+        <p>
+            <input type="checkbox" id="consentimiento" name="consentimiento" class="casilla" required>
+            <label for="consentimiento" class="declaracion">*Doy mi consentimiento</label>
+        </p>
+
+        <h3>Información importante</h3>
+
+        <p>
+            Al firmar esta petición queda establecido que usted presta su
+            consentimiento expreso al tratamiento de sus datos personales. Lea,
+            antes de firmar, la información básica.
+        </p>
+
+        <h3>Información basica</h3>
+
+        <p>
+            Los datos personales recogidos serán incorporados en el registro de
+            actividades de tratamiento del Ministerio de Educación y Formación
+            Profesional denominado SEDE ELECTRÓNICA en cumplimiento del
+            Reglamento General de Protección de Datos:
+        </p>
+
+        <ul>
+            <li><b>Responsable del tratamiento: </b>Subsecretaría de Educación y Formación Profesional</li>
+            <li><b>Finalidad: </b>Registro de los ciudadanos en la sede electrónica del
+                Ministerio, para realizar trámites electrónicos de los que el
+                ministerio es competente, comprendiendo todo el ciclo del trámite
+                administrativo
+            </li>
+            <li><b>Legitimación: </b>Consentimiento del interesado y orden EDU/947/2010,
+                de 13 de abril por la que se crea y regula el registro electrónico
+                del Ministerio de Educación y Formación Profesional
+            </li>
+            <li><b>Destinatarios: </b>No están previstos</li>
+            <li><b>Derechos: </b>Acceso, rectificación, limitación del tratamiento,
+                portabilidad de los datos, oposición y a no ser objeto de decisiones
+                individualizadas.</li>
+        </ul>
+
+        <p>
+            Declaro que he leído la INFORMACIÓN BÁSICA referente a los derechos
+            a ejercitar. Puede consultar la información adicional y detallada
+            sobre protección de datos en enlace:
+            <a href="https://sede.educacion.gob.es/registro-electronico/proteccion-datos" target="_blank">
+                https://sede.educacion.gob.es/registro-electronico/proteccion-datos
+            </a>
+        </p>
+
+        <br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <script src="comprobaciones.js"></script>
+
+</body>
+
+</html>
