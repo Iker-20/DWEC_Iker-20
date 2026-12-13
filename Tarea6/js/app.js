@@ -13,9 +13,9 @@ let mensaje = document.getElementById("mensaje");
 
 let listaGrupos = document.getElementById("lista-grupos");
 
-let resaltar = document.getElementById("btn-resaltar");
+let btnResaltar = document.getElementById("btn-resaltar");
 
-let borrar = document.getElementById("btn-limpiar");
+let btnLimpiar = document.getElementById("btn-limpiar");
 
 //Funcion para añadir los grupos
 function anadirGrupo(nombre, estilo){
@@ -62,12 +62,12 @@ formulario.addEventListener("submit", function(event) {
 });
 
 //Resalto el titulo
-resaltar.addEventListener("click", function(){
+btnResaltar.addEventListener("click", function(){
     titulo.className = "destacado";
 });
 
 //Borro la lista de los grupos
-borrar.addEventListener("click", function(){
+btnLimpiar.addEventListener("click", function(){
 
     listaGrupos.innerHTML = "";
 
