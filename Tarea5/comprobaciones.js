@@ -178,7 +178,7 @@ function comprobarFormulario(){
     }
 
     if (!comprobarContrasenia()){
-        alert("La contraseña debe tener más de 12 caracteres, un número y un símbolo permitido");
+        alert("La contraseña debe tener más de 12 caracteres, un número y un símbolo permitido (!@#%^&*)");
         return false;
     }
 
